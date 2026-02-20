@@ -1,0 +1,42 @@
+<mat-card>
+  <mat-card-header>
+    <mat-card-title>Sammanställning</mat-card-title>
+    <mat-card-subtitle>Övriga kostnader vid husköp</mat-card-subtitle>
+  </mat-card-header>
+
+  <mat-card-content>
+    <mat-list>
+
+      <mat-list-item>
+        <mat-icon matListItemIcon>savings</mat-icon>
+        <span matListItemTitle>Kontantinsats</span>
+        <span matListItemMeta class="amount">{{ resultsData?.kontantinsats }} kr</span>
+      </mat-list-item>
+
+      <mat-divider></mat-divider>
+
+      <mat-list-item>
+        <mat-icon matListItemIcon>description</mat-icon>
+        <span matListItemTitle>Pantbrev</span>
+        <span matListItemMeta class="amount">{{ resultsData?.pantbrev }} kr</span>
+      </mat-list-item>
+
+      <mat-divider></mat-divider>
+
+      <mat-list-item>
+        <mat-icon matListItemIcon>gavel</mat-icon>
+        <span matListItemTitle>Lagfart</span>
+        <span matListItemMeta class="amount">{{ resultsData?.lagfartskostnad }} kr</span>
+      </mat-list-item>
+
+      <mat-divider></mat-divider>
+
+      <mat-list-item class="total-row">
+        <mat-icon matListItemIcon>calculate</mat-icon>
+        <span matListItemTitle><strong>Total</strong></span>
+        <span matListItemMeta class="amount total-amount"><strong>{{ resultsData?.summa }} kr</strong></span>
+      </mat-list-item>
+
+    </mat-list>
+  </mat-card-content>
+</mat-card>

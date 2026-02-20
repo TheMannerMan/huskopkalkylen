@@ -1,9 +1,11 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Header } from './header/header';
+import { CalculationForm } from './calculation-form/calculation-form';
+import { CalculationResult } from './calculation-result/calculation-result';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [Header, CalculationForm, CalculationResult],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

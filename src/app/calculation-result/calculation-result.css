@@ -1,0 +1,15 @@
+.amount {
+  margin-left: auto;
+  font-size: 1rem;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.total-row {
+  background-color: rgba(0, 0, 0, 0.04);
+  border-radius: 4px;
+}
+
+.total-amount {
+  color: var(--mat-sys-primary);
+  font-size: 1.1rem;
+}
