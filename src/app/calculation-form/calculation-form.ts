@@ -1,14 +1,16 @@
 import { Component, signal, effect, computed, untracked, inject } from '@angular/core';
+import { DecimalPipe } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatInputModule } from '@angular/material/input';
+import { MatIconModule } from '@angular/material/icon';
 import { CalculationService } from '../calculation.service';
 
 @Component({
   selector: 'app-calculation-form',
-  imports: [MatCardModule, MatFormFieldModule, MatInputModule, MatButtonModule, FormsModule],
+  imports: [MatCardModule, MatFormFieldModule, MatInputModule, MatButtonModule, MatIconModule, FormsModule, DecimalPipe],
   templateUrl: './calculation-form.html',
   styleUrl: './calculation-form.css',
 })

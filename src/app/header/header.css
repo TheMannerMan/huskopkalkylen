@@ -1,0 +1,30 @@
+.modern-header {
+  background: linear-gradient(160deg, #1565c0 0%, #1976d2 55%, #1e88e5 100%) !important;
+  color: #fff;
+  box-shadow: 0 2px 16px rgba(21, 101, 192, 0.22);
+  padding: 0 24px !important;
+  min-height: 64px;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.header-icon {
+  font-size: 1.6rem !important;
+  height: 1.6rem !important;
+  width: 1.6rem !important;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.app-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  color: #fff;
+}

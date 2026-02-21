@@ -1,42 +1,39 @@
-<mat-card>
-  <mat-card-header>
-    <mat-card-title>Sammanställning</mat-card-title>
-    <mat-card-subtitle>Övriga kostnader vid husköp</mat-card-subtitle>
-  </mat-card-header>
+<div class="result-panel">
+  <div class="panel-header">
+    <div class="panel-header__icon">
+      <mat-icon>calculate</mat-icon>
+    </div>
+    <div>
+      <h2 class="panel-title">Din sammanställning</h2>
+      <p class="panel-subtitle">Övriga kostnader vid köpet</p>
+    </div>
+  </div>
 
-  <mat-card-content>
-    <mat-list>
+  <div class="total-block">
+    <div class="total-block__label">
+      <mat-icon>summarize</mat-icon>
+      <span>Totalt att ha redo</span>
+    </div>
+    <div class="total-block__value">{{ resultsData?.summa | number:'1.0-0' }} kr</div>
+  </div>
 
-      <mat-list-item>
-        <mat-icon matListItemIcon>savings</mat-icon>
-        <span matListItemTitle>Kontantinsats</span>
-        <span matListItemMeta class="amount">{{ resultsData?.kontantinsats }} kr</span>
-      </mat-list-item>
+  <div class="result-rows">
+    <div class="result-row">
+      <mat-icon class="row-icon">savings</mat-icon>
+      <span class="row-label">Kontantinsats</span>
+      <span class="row-value">{{ resultsData?.kontantinsats | number:'1.0-0' }} kr</span>
+    </div>
 
-      <mat-divider></mat-divider>
+    <div class="result-row">
+      <mat-icon class="row-icon">description</mat-icon>
+      <span class="row-label">Pantbrev</span>
+      <span class="row-value">{{ resultsData?.pantbrev | number:'1.0-0' }} kr</span>
+    </div>
 
-      <mat-list-item>
-        <mat-icon matListItemIcon>description</mat-icon>
-        <span matListItemTitle>Pantbrev</span>
-        <span matListItemMeta class="amount">{{ resultsData?.pantbrev }} kr</span>
-      </mat-list-item>
-
-      <mat-divider></mat-divider>
-
-      <mat-list-item>
-        <mat-icon matListItemIcon>gavel</mat-icon>
-        <span matListItemTitle>Lagfart</span>
-        <span matListItemMeta class="amount">{{ resultsData?.lagfartskostnad }} kr</span>
-      </mat-list-item>
-
-      <mat-divider></mat-divider>
-
-      <mat-list-item class="total-row">
-        <mat-icon matListItemIcon>calculate</mat-icon>
-        <span matListItemTitle><strong>Total</strong></span>
-        <span matListItemMeta class="amount total-amount"><strong>{{ resultsData?.summa }} kr</strong></span>
-      </mat-list-item>
-
-    </mat-list>
-  </mat-card-content>
-</mat-card>
+    <div class="result-row">
+      <mat-icon class="row-icon">gavel</mat-icon>
+      <span class="row-label">Lagfart</span>
+      <span class="row-value">{{ resultsData?.lagfartskostnad | number:'1.0-0' }} kr</span>
+    </div>
+  </div>
+</div>

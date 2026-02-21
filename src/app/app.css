@@ -1,0 +1,43 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f0f4f8;
+}
+
+.content-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 960px;
+  width: calc(100% - 48px);
+  margin: 40px auto;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 48px rgba(21, 101, 192, 0.14);
+}
+
+.panel {
+  padding: 40px 36px;
+}
+
+.panel--input {
+  background: #ffffff;
+}
+
+.panel--result {
+  background: linear-gradient(160deg, #1565c0 0%, #1976d2 55%, #1e88e5 100%);
+}
+
+@media (max-width: 680px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+    margin: 16px;
+    width: calc(100% - 32px);
+    border-radius: 16px;
+  }
+
+  .panel {
+    padding: 28px 24px;
+  }
+}

@@ -1,35 +1,40 @@
-<mat-card>
-  <mat-card-header>
-    <mat-card-title>Ange värden</mat-card-title>
-  </mat-card-header>
+<div class="form-panel">
+  <div class="panel-header">
+    <div class="panel-header__icon">
+      <mat-icon>edit_note</mat-icon>
+    </div>
+    <div>
+      <h2 class="panel-title">Ange uppgifter nedan</h2>
+    </div>
+  </div>
 
-  <mat-card-content>
+  <div class="fields">
     <mat-form-field appearance="outline">
       <mat-label>Husets pris</mat-label>
+      <mat-icon matPrefix class="field-icon">home</mat-icon>
       <input matInput type="number" [(ngModel)]="housePrice" />
-      <mat-hint>Ange i kronor</mat-hint>
+      <span matSuffix class="field-suffix">kr</span>
     </mat-form-field>
 
     <mat-form-field appearance="outline">
-      <mat-label>Kontantinsats</mat-label>
+      <mat-label>Kontantinsats (minst 15% av husets pris)</mat-label>
+      <mat-icon matPrefix class="field-icon">savings</mat-icon>
       <input matInput type="number" [(ngModel)]="downPayment" (blur)="validateDownPayment()" />
-      <mat-hint>Minst {{ minimumDownPayment() }} kr (15% av husets pris)</mat-hint>
-    </mat-form-field>
+      <span matSuffix class="field-suffix">kr</span>
+      </mat-form-field>
 
     <mat-form-field appearance="outline">
       <mat-label>Taxeringsvärde</mat-label>
+      <mat-icon matPrefix class="field-icon">account_balance</mat-icon>
       <input matInput type="number" [(ngModel)]="taxValue" />
+      <span matSuffix class="field-suffix">kr</span>
     </mat-form-field>
 
-  <mat-form-field appearance="outline">
+    <mat-form-field appearance="outline">
       <mat-label>Nuvarande pantbrev</mat-label>
+      <mat-icon matPrefix class="field-icon">description</mat-icon>
       <input matInput type="number" [(ngModel)]="mortgageDeed" />
+      <span matSuffix class="field-suffix">kr</span>
     </mat-form-field>
-  </mat-card-content>
-
-  <!-- <mat-card-actions>
-    <button mat-raised-button color="primary">
-      Beräkna
-    </button>
-  </mat-card-actions> -->
-</mat-card>
+  </div>
+</div>
